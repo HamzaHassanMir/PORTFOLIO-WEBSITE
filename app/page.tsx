@@ -189,6 +189,7 @@ const projectFilters = ["All", "Full Stack", "Website", "Database"];
 
 const certifications = [
   "The Complete Full-Stack Web Development Bootcamp — Dr. Angela Yu · Udemy",
+  "FULL STACK DEVELOPMENT WITH MERN · Digiskill.pk",
   "The Complete Python Pro Bootcamp — Dr. Angela Yu · Udemy",
   "Interactivity with JavaScript — University of Michigan · Coursera",
   "Python Data Structures — University of Michigan · Coursera",
