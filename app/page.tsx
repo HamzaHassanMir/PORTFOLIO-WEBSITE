@@ -55,14 +55,14 @@ const typedWords = [
 const skillBars = [
   { label: "Frontend (React, Next.js, Tailwind)", value: 90 },
   { label: "Backend (Node.js, Express, REST APIs)", value: 85 },
-  { label: "Databases (MongoDB, SQL, PostgreSQL)", value: 80 },
+  { label: "Databases (MongoDB, SQL, PostgreSQL, PL/SQL(Oracle Data Base))", value: 80 },
 ];
 
 const skills = {
   Languages: ["JavaScript", "TypeScript", "Python", "HTML5", "CSS3"],
   Frontend: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS"],
   Backend: ["Node.js", "Express.js", "REST APIs"],
-  Database: ["MongoDB", "Mongoose", "SQL", "PostgreSQL"],
+  Database: ["MongoDB", "Mongoose", "SQL", "PostgreSQL, PL/SQL(Oracle Data Base)"],
   "Tools & Platforms": [
     "Git",
     "GitHub",
